@@ -1,0 +1,12 @@
+﻿{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "ConnectionStrings": {
+    "DatabaseConnectionString": "Server=Server-adress.com; Port=0000; Database=Database-name; Username=User; Password=12341234"
+  }
+}

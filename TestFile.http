@@ -1,0 +1,18 @@
+### GET Request to the help section of the devices endpoint
+GET localhost:5156/devices/help
+
+### GET Request for all devices
+GET localhost:5156/devices
+
+### GET Request for a specific device by ID
+GET localhost:5156/devices/ID/1
+
+### POST Request to create a new device
+POST localhost:5156/devices
+Content-Type: application/json
+
+{
+    "pieceId": 2,
+    "name": "New Device",
+    "Description": "This is a newly created device."
+}

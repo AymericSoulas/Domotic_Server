@@ -52,3 +52,10 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Idea files
+.idea/
+
+# Settings files
+appsettings.Development.json
+appsettings.json
